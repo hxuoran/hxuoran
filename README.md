@@ -27,12 +27,12 @@ Ph.D. in Electronics & Electrical Engineering, **University of Glasgow** · Memb
 |---|---|---|
 | [**Tongji708A/profiling-ai-massive-multi-agent-systems-in-6g-oran**](https://github.com/Tongji708A/profiling-ai-massive-multi-agent-systems-in-6g-oran) | 6G O-RAN & Edge AI | Reference Python framework, trace replay, and 5G/vLLM testbed archive for **Agent Functional Splits (AFS)** |
 | [**Tongji708A/aerial-cuphy-rtx5090**](https://github.com/Tongji708A/aerial-cuphy-rtx5090) | CUDA 5G NR L1 | Patches, scripts, and 208/208 L1 test-vector validation running **NVIDIA Aerial cuPHY** on consumer RTX 5090 (`sm_120`) |
-| [**ab8266339/spacemit-k3-oai-l1**](https://github.com/ab8266339/spacemit-k3-oai-l1) | RISC-V 5G NR L1 | **OpenAirInterface 5G NR L1** on SpacemiT K3 (`RVV 1.0` VLEN-256 / VLEN-1024): DFT, front-end, `Zbc` CRC, and `libk3rt` |
-| [**ab8266339/spacemit-k3-llama-enhancements**](https://github.com/ab8266339/spacemit-k3-llama-enhancements) | RISC-V Edge LLM | Reproducible `Qwen3.6-35B-A3B` MoE launch profiles and `SPACEMIT0` accelerator benchmarks (`2.4x` prefill throughput) |
-| [**ab8266339/simplex-stability-lean**](https://github.com/ab8266339/simplex-stability-lean) | Convex Geometry · Lean 4 | Formal verification of explicit global Gaussian orthant bounds, spherical mean-width stability, and $O(\rho^6)$ shell expansion |
+| [**hxuoran/spacemit-k3-oai-l1**](https://github.com/hxuoran/spacemit-k3-oai-l1) | RISC-V 5G NR L1 | **OpenAirInterface 5G NR L1** on SpacemiT K3 (`RVV 1.0` VLEN-256 / VLEN-1024): DFT, front-end, `Zbc` CRC, and `libk3rt` |
+| [**hxuoran/spacemit-k3-llama-enhancements**](https://github.com/hxuoran/spacemit-k3-llama-enhancements) | RISC-V Edge LLM | Reproducible `Qwen3.6-35B-A3B` MoE launch profiles and `SPACEMIT0` accelerator benchmarks (`2.4x` prefill throughput) |
+| [**hxuoran/simplex-stability-lean**](https://github.com/hxuoran/simplex-stability-lean) | Convex Geometry · Lean 4 | Formal verification of explicit global Gaussian orthant bounds, spherical mean-width stability, and $O(\rho^6)$ shell expansion |
 | [**Tongji708A/simplex-uniqueness-lean**](https://github.com/Tongji708A/simplex-uniqueness-lean) | Convex Geometry · Lean 4 | Machine-checked resolution of the equality cases of the Weak Simplex Conjecture (Mulgund Open Problem 8.1) |
 | [**Tongji708A/hsfn-lean**](https://github.com/Tongji708A/hsfn-lean) | Network Theory · Lean 4 | Lean 4 + `mathlib` formalization of the combinatorial core of **Hyper-Simplex Fractal Networks (HSFN)** |
-| [**ab8266339/Multijammer-raft**](https://github.com/ab8266339/Multijammer-raft) | Wireless Consensus · Lean 4 | Machine-checked proof supplement for *Raft-Based Wireless Blockchain Networks in the Presence of Multiple Malicious Jammers* (*IEEE WCL*) |
+| [**hxuoran/Multijammer-raft**](https://github.com/hxuoran/Multijammer-raft) | Wireless Consensus · Lean 4 | Machine-checked proof supplement for *Raft-Based Wireless Blockchain Networks in the Presence of Multiple Malicious Jammers* (*IEEE WCL*) |
 
 Full laboratory index (including our 23-repository Lean 4 cryptographic formalization corpus `verified-*`): **[github.com/Tongji708A](https://github.com/Tongji708A)** · **[tongji708a.github.io](https://tongji708a.github.io/)**
 
